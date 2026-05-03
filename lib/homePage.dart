@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:student_portal/body_section.dart';
-
+import 'package:student_portal/login_page.dart';
 class HomePage extends StatelessWidget{
 const HomePage ({super.key});
+
 Widget build(BuildContext Context){
   return Scaffold(
     appBar: AppBar(
@@ -52,7 +53,11 @@ child: Text("I'm menu section",
           leading: Icon(Icons.login),
           title: Text("Login",
           style: GoogleFonts.aDLaMDisplay(),),
-          onTap: (){},
+          onTap: (){
+            Navigator.push(Context, MaterialPageRoute(builder: (Context){
+              return loginPage();
+            }));
+          },
         )
         ,
         ListTile(
